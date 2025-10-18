@@ -1,0 +1,231 @@
+,Country,CID
+0,Afghanistan,Af0
+1,Albania,Al1
+2,Algeria,Al2
+3,American Samoa,Am3
+4,Angola,An4
+5,Antarctica,An5
+6,Antigua and Barbuda,An6
+7,Argentina,Ar7
+8,Armenia,Ar8
+9,Aruba,Ar9
+10,Australia,Au10
+11,Austria,Au11
+12,Azerbaijan,Az12
+13,Bahrain,Ba13
+14,Bangladesh,Ba14
+15,Barbados,Ba15
+16,Belarus,Be16
+17,Belgium,Be17
+18,Belize,Be18
+19,Benin,Be19
+20,Bermuda,Be20
+21,Bhutan,Bh21
+22,Bolivia,Bo22
+23,Bosnia and Herzegovina,Bo23
+24,Botswana,Bo24
+25,Brazil,Br25
+26,British Virgin Islands,Br26
+27,Brunei,Br27
+28,Bulgaria,Bu28
+29,Burkina Faso,Bu29
+30,Burma,Bu30
+31,Burundi,Bu31
+32,Cabo Verde,Ca32
+33,Cambodia,Ca33
+34,Cameroon,Ca34
+35,Canada,Ca35
+36,Cayman Islands,Ca36
+37,Central African Republic,Ce37
+38,Chad,Ch38
+39,Chile,Ch39
+40,China,Ch40
+41,Colombia,Co41
+42,Comoros,Co42
+43,Congo-Brazzaville,Co43
+44,Congo-Kinshasa,Co44
+45,Cook Islands,Co45
+46,Costa Rica,Co46
+47,Cote d'Ivoire,Co47
+48,Croatia,Cr48
+49,Cuba,Cu49
+50,Cyprus,Cy50
+51,Czechia,Cz51
+52,Denmark,De52
+53,Djibouti,Dj53
+54,Dominica,Do54
+55,Dominican Republic,Do55
+56,Ecuador,Ec56
+57,Egypt,Eg57
+58,El Salvador,El58
+59,Equatorial Guinea,Eq59
+60,Eritrea,Er60
+61,Estonia,Es61
+62,Eswatini,Es62
+63,Ethiopia,Et63
+64,Falkland Islands,Fa64
+65,Faroe Islands,Fa65
+66,Fiji,Fi66
+67,Finland,Fi67
+68,Former Czechoslovakia,Fo68
+69,Former Serbia and Montenegro,Fo69
+70,Former U.S.S.R.,Fo70
+71,Former Yugoslavia,Fo71
+72,France,Fr72
+73,French Guiana,Fr73
+74,French Polynesia,Fr74
+75,Gabon,Ga75
+76,"Gambia, The",Ga76
+77,Georgia,Ge77
+78,Germany,Ge78
+79,"Germany, East",Ge79
+80,"Germany, West",Ge80
+81,Ghana,Gh81
+82,Gibraltar,Gi82
+83,Greece,Gr83
+84,Greenland,Gr84
+85,Grenada,Gr85
+86,Guadeloupe,Gu86
+87,Guam,Gu87
+88,Guatemala,Gu88
+89,Guinea,Gu89
+90,Guinea-Bissau,Gu90
+91,Guyana,Gu91
+92,Haiti,Ha92
+93,Hawaiian Trade Zone,Ha93
+94,Honduras,Ho94
+95,Hong Kong,Ho95
+96,Hungary,Hu96
+97,Iceland,Ic97
+98,India,In98
+99,Indonesia,In99
+100,Iran,Ir100
+101,Iraq,Ir101
+102,Ireland,Ir102
+103,Israel,Is103
+104,Italy,It104
+105,Jamaica,Ja105
+106,Japan,Ja106
+107,Jordan,Jo107
+108,Kazakhstan,Ka108
+109,Kenya,Ke109
+110,Kiribati,Ki110
+111,Kosovo,Ko111
+112,Kuwait,Ku112
+113,Kyrgyzstan,Ky113
+114,Laos,La114
+115,Latvia,La115
+116,Lebanon,Le116
+117,Lesotho,Le117
+118,Liberia,Li118
+119,Libya,Li119
+120,Lithuania,Li120
+121,Luxembourg,Lu121
+122,Macau,Ma122
+123,Madagascar,Ma123
+124,Malawi,Ma124
+125,Malaysia,Ma125
+126,Maldives,Ma126
+127,Mali,Ma127
+128,Malta,Ma128
+129,Martinique,Ma129
+130,Mauritania,Ma130
+131,Mauritius,Ma131
+132,Mexico,Me132
+133,Micronesia,Mi133
+134,Moldova,Mo134
+135,Mongolia,Mo135
+136,Montenegro,Mo136
+137,Montserrat,Mo137
+138,Morocco,Mo138
+139,Mozambique,Mo139
+140,Namibia,Na140
+141,Nauru,Na141
+142,Nepal,Ne142
+143,Netherlands,Ne143
+144,Netherlands Antilles,Ne144
+145,New Caledonia,Ne145
+146,New Zealand,Ne146
+147,Nicaragua,Ni147
+148,Niger,Ni148
+149,Nigeria,Ni149
+150,Niue,Ni150
+151,North Korea,No151
+152,North Macedonia,No152
+153,Northern Mariana Islands,No153
+154,Norway,No154
+155,Oman,Om155
+156,Pakistan,Pa156
+157,Palestinian Territories,Pa157
+158,Panama,Pa158
+159,Papua New Guinea,Pa159
+160,Paraguay,Pa160
+161,Peru,Pe161
+162,Philippines,Ph162
+163,Poland,Po163
+164,Portugal,Po164
+165,Puerto Rico,Pu165
+166,Qatar,Qa166
+167,Reunion,Re167
+168,Romania,Ro168
+169,Russia,Ru169
+170,Rwanda,Rw170
+171,Saint Helena,Sa171
+172,Saint Kitts and Nevis,Sa172
+173,Saint Lucia,Sa173
+174,Saint Pierre and Miquelon,Sa174
+175,Saint Vincent/Grenadines,Sa175
+176,Samoa,Sa176
+177,Sao Tome and Principe,Sa177
+178,Saudi Arabia,Sa178
+179,Senegal,Se179
+180,Serbia,Se180
+181,Seychelles,Se181
+182,Sierra Leone,Si182
+183,Singapore,Si183
+184,Slovakia,Sl184
+185,Slovenia,Sl185
+186,Solomon Islands,So186
+187,Somalia,So187
+188,South Africa,So188
+189,South Korea,So189
+190,South Sudan,So190
+191,Spain,Sp191
+192,Sri Lanka,Sr192
+193,Sudan,Su193
+194,Suriname,Su194
+195,Sweden,Sw195
+196,Switzerland,Sw196
+197,Syria,Sy197
+198,Taiwan,Ta198
+199,Tajikistan,Ta199
+200,Tanzania,Ta200
+201,Thailand,Th201
+202,The Bahamas,Th202
+203,Timor-Leste,Ti203
+204,Togo,To204
+205,Tonga,To205
+206,Trinidad and Tobago,Tr206
+207,Tunisia,Tu207
+208,Turkiye,Tu208
+209,Turkmenistan,Tu209
+210,Turks and Caicos Islands,Tu210
+211,Tuvalu,Tu211
+212,U.S. Pacific Islands,U.212
+213,U.S. Territories,U.213
+214,U.S. Virgin Islands,U.214
+215,Uganda,Ug215
+216,Ukraine,Uk216
+217,United Arab Emirates,Un217
+218,United Kingdom,Un218
+219,United States,Un219
+220,Uruguay,Ur220
+221,Uzbekistan,Uz221
+222,Vanuatu,Va222
+223,Venezuela,Ve223
+224,Vietnam,Vi224
+225,Wake Island,Wa225
+226,Western Sahara,We226
+227,Yemen,Ye227
+228,Zambia,Za228
+229,Zimbabwe,Zi229
